@@ -1,7 +1,7 @@
 {
 	"name": "@kaged/natives",
 	"description": "Rust N-API bindings providing high-performance grep, glob, AST search, fd, workspace profiling, and fs-cache operations via native platform binaries",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"license": "AGPL-3.0",
 	"repository": {
 		"type": "git",
