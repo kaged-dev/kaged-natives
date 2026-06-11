@@ -30,9 +30,8 @@
 use std::future::Future;
 
 use napi::{Env, Error, Result, Task, bindgen_prelude::*};
-use crate::cancel as core_cancel;
 
-use crate::prof::profile_region;
+use crate::{cancel as core_cancel, prof::profile_region};
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Cancellation
