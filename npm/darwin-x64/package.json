@@ -1,0 +1,23 @@
+{
+	"name": "@kaged/natives-darwin-x64",
+	"description": "Prebuilt darwin-x64 binary for @kaged/natives",
+	"version": "0.0.0",
+	"license": "AGPL-3.0",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/kaged-dev/kaged-natives.git"
+	},
+	"main": "kaged-natives.darwin-x64.node",
+	"files": [
+		"kaged-natives.darwin-x64.node"
+	],
+	"os": [
+		"darwin"
+	],
+	"cpu": [
+		"x64"
+	],
+	"publishConfig": {
+		"access": "public"
+	}
+}

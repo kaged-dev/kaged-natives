@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - uses: Swatinem/rust-cache@v2
+
+      - run: bun install --frozen-lockfile
+
+      - name: Rustfmt
+        run: cargo fmt --all --check
+
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets
+
+      - name: Build (debug)
+        run: bun run build:dev
+
+      - name: Typecheck
+        run: bun run typecheck
+
+      - name: Biome
+        run: bunx biome ci .
+
+      - name: Test
+        run: |
+          shopt -s globstar nullglob
+          files=(src/**/*.test.ts __tests__/**/*.test.ts)
+          if [ ${#files[@]} -gt 0 ]; then
+            bun test
+          else
+            echo "No test files yet, skipping"
+          fi

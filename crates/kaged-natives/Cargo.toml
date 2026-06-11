@@ -1,0 +1,41 @@
+[package]
+name = "kaged-natives"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ast-grep-core.workspace = true
+dashmap.workspace = true
+globset.workspace = true
+grep-matcher.workspace = true
+grep-regex.workspace = true
+grep-searcher.workspace = true
+ignore.workspace = true
+memmap2.workspace = true
+inferno.workspace = true
+kaged-ast.workspace = true
+napi.workspace = true
+napi-derive.workspace = true
+parking_lot.workspace = true
+rayon.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+smallvec.workspace = true
+tokio.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[build-dependencies]
+napi-build.workspace = true

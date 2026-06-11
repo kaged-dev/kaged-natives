@@ -1,0 +1,26 @@
+{
+	"name": "@kaged/natives-linux-x64-gnu",
+	"description": "Prebuilt linux-x64-gnu binary for @kaged/natives",
+	"version": "0.0.0",
+	"license": "AGPL-3.0",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/kaged-dev/kaged-natives.git"
+	},
+	"main": "kaged-natives.linux-x64-gnu.node",
+	"files": [
+		"kaged-natives.linux-x64-gnu.node"
+	],
+	"os": [
+		"linux"
+	],
+	"cpu": [
+		"x64"
+	],
+	"libc": [
+		"glibc"
+	],
+	"publishConfig": {
+		"access": "public"
+	}
+}

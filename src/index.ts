@@ -1,0 +1,37 @@
+export { loadNative } from "./loader.ts";
+
+export type {
+	AstFindMatch,
+	AstFindOptions,
+	AstFindResult,
+	AstMatchStrictness,
+	AstReplaceChange,
+	AstReplaceFileChange,
+	AstReplaceOptions,
+	AstReplaceResult,
+	ContextLine,
+	FuzzyFindMatch,
+	FuzzyFindOptions,
+	FuzzyFindResult,
+	GlobMatchEntry,
+	GlobOptions,
+	GlobResult,
+	GrepMatch,
+	GrepOptions,
+	GrepOutputMode,
+	GrepResult,
+	ListWorkspaceOptions,
+	ListWorkspaceResult,
+	NativeBindings,
+	OnGlobMatch,
+	OnGrepMatch,
+	SearchMatch,
+	SearchOptions,
+	SearchResult,
+	SummaryOptions,
+	SummaryResult,
+	SummarySegment,
+	WorkProfile,
+} from "./types.ts";
+
+export { FileType } from "./types.ts";
